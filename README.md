@@ -1,5 +1,7 @@
 # pslscore-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pslscore-pslscore-mcp-e87ff33e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pslscore-pslscore-mcp-e87ff33e)
+
 Keyless MCP wrapper for [PSLScore](https://pslscore.ai). The hosted Streamable HTTP server lives at `https://pslscore.ai/api/mcp`. This package is a thin stdio proxy for clients that still launch a local process.
 
 - Site: https://pslscore.ai
